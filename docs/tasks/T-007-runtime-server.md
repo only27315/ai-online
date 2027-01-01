@@ -1,6 +1,6 @@
 # T-007 对局运行时、持久化与服务端 API
 
-- 负责人：PLAT
+- 负责人：平台与运行时（PLAT）
 - 前置依赖：T-004、T-005、T-006、T-001
 - 范围：
   - `packages/runtime`：对局编排循环（读 ViewContext → 并发调 provider → 校验动作 → 推进内核 → 追事件 → 推送）

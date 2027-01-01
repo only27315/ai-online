@@ -1,6 +1,6 @@
 # T-004 内核实现：回合引擎 + 视野投影（游戏无关）
 
-- 负责人：ARCH
+- 负责人：架构与内核（ARCH）
 - 前置依赖：T-001、T-002（板子规则完备）
 - 范围：
   - `packages/core`：`GameDefinition` 接口、状态机推进 `step`、事件归约 `reduce`、确定性 RNG（seed 派生）
