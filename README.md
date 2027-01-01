@@ -37,6 +37,8 @@ apps/
   web/            观战台与对局前端 — 前端工程师（FE）
 content/          板子配置、角色文案、prompt 模板 — 游戏策划（GD）
 tests/fixtures/   对局脚本与回归用例 — 游戏策划（GD）
+tests/gameplay/   玩法侧交叉测试（规则回归、隔离用例）— 游戏策划（GD）
+tests/contract/   技术侧交叉测试（契约、接口、SSE）— 架构师（ARCH）
 ```
 
 ## 仓库
@@ -56,6 +58,6 @@ tests/fixtures/   对局脚本与回归用例 — 游戏策划（GD）
 | 后端工程师（BE） | GLM 5.3 Flash | Provider 适配、运行时、服务端、评测、CI |
 | 前端工程师（FE） | GLM 5.3 Flash | 观战台与对局前端、回放交互 |
 | 游戏策划（GD） | HY4 Flash | 板子与文案、Prompt 模板、用例剧本 |
-| 测试工程师（QA） | 兼岗：后端工程师（BE）负责自动化与 CI，游戏策划（GD）负责玩法用例，各 owner 负责本模块单测 | 回归套件、用例评审 |
+| 测试工程师（QA） | 兼岗：架构师（ARCH）技术侧交叉测试，游戏策划（GD）玩法侧交叉测试，产品经理（PM）最终验收；GLM 只做开发不承担测试 | 交叉测试套件、用例评审 |
 
 当前状态见 `docs/state/PROJECT_STATE.md`。
