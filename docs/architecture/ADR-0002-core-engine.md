@@ -2,7 +2,7 @@
 
 - 状态：proposed（待 T-001 契约验证）
 - 日期：2027-01-01
-- 记录人：架构与内核（ARCH）
+- 记录人：架构师（ARCH）
 
 ## 问题
 
@@ -24,7 +24,7 @@
 ## 边界（内核不做什么）
 
 - 不调用模型、不发起网络请求、不读写文件、不推送 SSE —— 全部由 `packages/runtime` 与 `apps/server` 承担。
-- 不定义 prompt 文本（内容与体验（CREA）的 `content/` 负责），内核只输出结构化 `ViewContext`。
+- 不定义 prompt 文本（游戏策划（GD）的 `content/` 负责），内核只输出结构化 `ViewContext`。
 
 ## 后果
 

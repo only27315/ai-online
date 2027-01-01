@@ -15,7 +15,7 @@
 | 文档 | 作用 |
 |---|---|
 | `AGENTS.md` | 所有模型会话的开工引导与硬性规则 |
-| `docs/team/ROLES.md` | 四个成员的角色分工、目录所有权、为什么不这么分不行 |
+| `docs/team/ROLES.md` | 岗位与成员分工、目录所有权、为什么这么兼 |
 | `docs/team/WORKFLOW.md` | 任务卡模板、交接协议、分支与提交规范 |
 | `docs/state/PROJECT_STATE.md` | 单一事实来源：当前进度与下一步 |
 | `docs/architecture/` | 架构 ADR（技术选型、内核设计、信息隔离模型） |
@@ -26,17 +26,17 @@
 
 ```
 packages/
-  contracts/      跨模块类型与 Schema（唯一事实来源，架构与内核（ARCH）所有）
-  core/           规则无关内核：回合引擎、事件总线、视野投影、裁判 — 架构与内核（ARCH）
-  games/werewolf/ 狼人杀规则实现 — 架构与内核（ARCH）
-  providers/      多模型适配层 — 平台与运行时（PLAT）
-  runtime/        对局编排、持久化、回放 — 平台与运行时（PLAT）
-  eval/           对抗评测与指标 — 平台与运行时（PLAT）
+  contracts/      跨模块类型与 Schema（唯一事实来源，架构师（ARCH）所有）
+  core/           规则无关内核：回合引擎、事件总线、视野投影、裁判 — 架构师（ARCH）
+  games/werewolf/ 狼人杀规则实现 — 架构师（ARCH）
+  providers/      多模型适配层 — 后端工程师（BE）
+  runtime/        对局编排、持久化、回放 — 后端工程师（BE）
+  eval/           对抗评测与指标 — 后端工程师（BE）
 apps/
-  server/         API 网关 + SSE/WS 推送 — 平台与运行时（PLAT）
-  web/            观战台与对局前端 — 内容与体验（CREA）
-content/          板子配置、角色文案、prompt 模板 — 内容与体验（CREA）
-tests/fixtures/   对局脚本与回归用例 — 内容与体验（CREA）
+  server/         API 网关 + SSE/WS 推送 — 后端工程师（BE）
+  web/            观战台与对局前端 — 前端工程师（FE）
+content/          板子配置、角色文案、prompt 模板 — 游戏策划（GD）
+tests/fixtures/   对局脚本与回归用例 — 游戏策划（GD）
 ```
 
 ## 仓库
@@ -45,15 +45,17 @@ tests/fixtures/   对局脚本与回归用例 — 内容与体验（CREA）
 - 协作入口：先读 `AGENTS.md`，再按顺序读 `docs/state/PROJECT_STATE.md` 与对应任务卡
 - 安装 / 类型检查 / 测试 / lint 命令待 T-003 骨架落地后补入本文件
 
-## 角色称呼
+## 岗位与成员
 
-四个角色一律写作「中文名（代号）」，定义见 `docs/team/ROLES.md`：
+岗位按开发团队标准设置，一律写作「中文岗位名（英文代号）」，定义见 `docs/team/ROLES.md`：
 
-| 中文名（代号） | 对应成员 | 主要负责 |
+| 岗位（代号） | 承担成员 | 主要负责 |
 |---|---|---|
-| 产品负责人（PM） | 用户 | 范围、选型、验收、发布 |
-| 架构与内核（ARCH） | DeepSeek V4.1 Flash | 契约、内核、规则、信息隔离 |
-| 平台与运行时（PLAT） | GLM 5.3 Flash | Provider 适配、运行时、服务端、评测 |
-| 内容与体验（CREA） | HY4 Flash | 板子与文案、前端观战台、测试剧本 |
+| 产品经理（PM） | 用户 | 范围、选型、验收、发布 |
+| 架构师（ARCH） | DeepSeek V4.1 Flash | 契约、内核、规则、信息隔离 |
+| 后端工程师（BE） | GLM 5.3 Flash | Provider 适配、运行时、服务端、评测、CI |
+| 前端工程师（FE） | HY4 Flash | 观战台与对局前端、回放交互 |
+| 游戏策划（GD） | HY4 Flash | 板子与文案、Prompt 模板、用例剧本 |
+| 测试工程师（QA） | 兼岗：后端工程师（BE）负责自动化与 CI，游戏策划（GD）负责玩法用例，各 owner 负责本模块单测 | 回归套件、用例评审 |
 
 当前状态见 `docs/state/PROJECT_STATE.md`。
