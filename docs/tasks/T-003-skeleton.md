@@ -11,5 +11,5 @@
 - 验收标准：
   - [ ] `pnpm -r typecheck`、`pnpm -r test`、`pnpm lint` 全通过（可测试为 0 条但命令成功）
   - [ ] `apps/server` 启动后 `curl /health` 返回 200
-  - [ ] CI 在 GitHub 上跑通（产品经理（PM）建仓库后验证）
+  - [ ] CI 在 GitHub 上跑通（产品负责人（PO）建仓库后验证）
   - [ ] `better-sqlite3` 在本机 Windows 安装成功并跑通一条读写验证（脚本或自测，结果附 handoff）；失败则按 ADR-0001 降级方案补 ADR
