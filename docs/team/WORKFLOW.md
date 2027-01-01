@@ -13,7 +13,7 @@
 | GLM 5.3 Flash | 你是后端工程师（BE），负责 T-003。按 AGENTS.md 自举后复述。 |
 | DeepSeek V4.1 Flash | 你是架构师（ARCH），负责 T-001。按 AGENTS.md 自举后复述。 |
 | HY4 Flash | 你是游戏策划（GD），负责 T-002。按 AGENTS.md 自举后复述。 |
-| HY4 Flash | 你是前端工程师（FE），负责 T-008。按 AGENTS.md 自举后复述。 |
+| GLM 5.3 Flash | 你是前端工程师（FE），负责 T-008。按 AGENTS.md 自举后复述。 |
 
 规则：
 - 口令只给「岗位 + 任务号」，不重复任务细节（细节在任务卡里）；否则任务卡之外的描述容易变成过期口径。
