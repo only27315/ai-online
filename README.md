@@ -18,6 +18,7 @@
 | `docs/team/ROLES.md` | 岗位与成员分工、目录所有权、为什么这么兼 |
 | `docs/team/WORKFLOW.md` | 任务卡模板、交接协议、分支与提交规范 |
 | `docs/state/PROJECT_STATE.md` | 单一事实来源：当前进度与下一步 |
+| `docs/planning/ROADMAP.md` | 开发优先级、执行顺序、阶段出口标准与调整触发条件 |
 | `docs/architecture/` | 架构 ADR（技术选型、内核设计、信息隔离模型） |
 | `docs/tasks/` | 任务卡 |
 | `docs/handoff/` | 跨模型交接记录 |
